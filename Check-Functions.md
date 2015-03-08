@@ -9,7 +9,7 @@
 
 `uint8_t __checkFunc(uint8_t Function_Number); `
 
-Our modbus suppor only few functions codes other codes generate error.
+Our modbus support only few functions codes other codes generate error.
 
 *Check Data Value
 
