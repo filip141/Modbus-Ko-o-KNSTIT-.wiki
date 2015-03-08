@@ -1,3 +1,6 @@
+### Check Functions
+
+
 * Check Device Address
 
 `uint8_t __checkAddr(uint8_t address); `
