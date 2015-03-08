@@ -5,7 +5,7 @@
 
 `void Delay_Init(void);`
 
-Initialize timers for delay function
+Initializes timers for delay function
 
 * Delay Function
 
@@ -17,7 +17,7 @@ Accept time in miliseconds.
 
 `void Modbus_Init(void);`
 
-Initialize Modbus.
+Initializes Modbus.
 
 * UART Send String
 
