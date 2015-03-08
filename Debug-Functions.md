@@ -55,3 +55,11 @@ Rewrites 16 bits to Modbus ASCII char format.
 `void SetDevAddr(uint8_t Addr);`
 
 Sets device address
+
+
+* Rewriting chars
+
+
+`void RewritingChars(char *destination, uint8_t from, uint8_t to);`
+
+Rewrites chars from word(modbus frame) array to destination array
