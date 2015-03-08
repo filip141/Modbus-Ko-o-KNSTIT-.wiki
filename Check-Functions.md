@@ -18,7 +18,7 @@ Our modbus suppor only few functions codes other codes generate error.
 
 `uint8_t Check_DataVal_F16(uint16_t Databytes);`
 
-Checks number of bytes and querry function.
+Checks number of bytes in querry function.
 
 *Check Data Address
 
