@@ -41,3 +41,17 @@ Changes value of register specified in querry.
 `void ForceMultipleRegisters(void);`
 
 Changes value of multiple registers. 
+
+* Error Message
+
+`void ErrorMessage(uint8_t ErrorCode);`
+
+Sends Error message. Error Code can be set as 
+
+ILLEGAL_FUNCTION,
+
+
+ILLEGAL_DATA_ADDR,
+
+
+ILLEGAL_DATA_VAL,
