@@ -1,6 +1,6 @@
 ### Directory Structure
 
-![](https://lh6.googleusercontent.com/gSHuJbpsNQW0z3HRWa7hsMHbsJQrNnkk7vU0_sjXwvZADsYx_US2Xc9ZK-YPlYIbhiV3XTZNQr_5KqQ=w1335-h492)
+![](https://lh3.googleusercontent.com/Xgd6VZlROyZ5uz27e17dmY_cw7-EtVdxvWIfbPSXcXH4DQOz2IueUFGZN7qtbo7BO8k7gK7GkdCqaGk=w1335-h492)
 
 Main project directory contain 3 main folders 
 
