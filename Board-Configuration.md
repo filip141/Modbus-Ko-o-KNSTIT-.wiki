@@ -2,7 +2,7 @@
 
 To power supply Max485 from discovery board you should set jumpers properly.
 
-![](https://lh5.googleusercontent.com/ssjNcC-t-mF__TfaD8c3oH1O0WuNlJY5lCnGICSHVT8e32oOQtF7iRpA-AoPNvUf0ZQoeFjgKQg=w1342-h480)
+![](https://lh3.googleusercontent.com/p31o-OMFNuJKVxSgfSa-qdj5vmlC0_-P4kjgAXg6VwY5_lKRzbP7OikMOLOeTb0TqIVssANripuw7P4=w1335-h492)
 
 PIN Configuration
 
